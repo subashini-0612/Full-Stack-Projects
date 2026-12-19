@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Requests | SkillBridge</title>
+
+    <link rel="stylesheet" href="../css/requests.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+
+        <h2>SkillBridge</h2>
+
+        <ul>
+
+            <li onclick="window.location.href='dashboard.html'">
+                <i class="fa-solid fa-house"></i>
+                Dashboard
+            </li>
+
+            <li onclick="window.location.href='browseskills.html'">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                Browse Skills
+            </li>
+
+            <li onclick="window.location.href='profile.html'">
+               <i class="fa-solid fa-user"></i>
+               Profile
+            </li>
+
+            <li class="active">
+               <i class="fa-solid fa-right-left"></i>
+               Requests
+            </li>
+
+            <li onclick="logout()">
+               <i class="fa-solid fa-right-from-bracket"></i>
+               Logout
+            </li>
+
+        </ul>
+
+    </aside>
+
+
+    <!-- Main Content -->
+
+    <main class="main-content">
+
+        <!-- Topbar -->
+
+        <div class="topbar">
+
+            <div class="search-box">
+                <input type="text" placeholder="Search...">
+            </div>
+
+            <div class="profile">
+
+                <i class="fa-solid fa-circle-user"></i>
+
+                <span id="requestUserName"></span>
+
+            </div>
+
+        </div>
+
+
+        <!-- Heading -->
+
+        <section class="heading">
+
+            <h1>Exchange Requests</h1>
+
+            <p>Manage your skill exchange requests.</p>
+
+        </section>
+
+
+        <!-- Requests -->
+
+        <!-- Received Requests -->
+
+        <section class="requests-section">
+
+          <h2>Received Requests</h2>
+
+          <div id="receivedRequests"></div>
+
+        </section>
+
+
+        <!-- Sent Requests -->
+
+        <section class="requests-section">
+
+           <h2>Sent Requests</h2>
+
+           <div id="sentRequests"></div>
+
+        </section>
+
+        <!-- Accepted Exchanges -->
+
+        <section class="requests-section">
+
+           <h2>My Accepted Exchanges</h2>
+
+           <div id="acceptedRequests"></div>
+
+        </section>
+
+    </main>
+
+</div>
+
+
+<script src="../js/requests.js"></script>
+
+</body>
+
+</html>

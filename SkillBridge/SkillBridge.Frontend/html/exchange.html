@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Skill Exchange | SkillBridge</title>
+
+    <link rel="stylesheet" href="../css/exchange.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+
+        <h2>SkillBridge</h2>
+
+        <ul>
+
+            <li onclick="window.location.href='dashboard.html'">
+                <i class="fa-solid fa-house"></i>
+                Dashboard
+            </li>
+
+            <li onclick="window.location.href='browseskills.html'">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                Browse Skills
+            </li>
+
+            <li onclick="window.location.href='profile.html'">
+                <i class="fa-solid fa-user"></i>
+                Profile
+            </li>
+
+            <li class="active">
+                <i class="fa-solid fa-right-left"></i>
+                Exchange
+            </li>
+
+            <li onclick="window.location.href='requests.html'">
+                <i class="fa-solid fa-envelope"></i>
+                Requests
+            </li>
+
+            <li onclick="logout()">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                Logout
+            </li>
+
+        </ul>
+
+    </aside>
+
+
+    <!-- Main Content -->
+
+    <main class="main-content">
+
+        <!-- Topbar -->
+
+        <div class="topbar">
+
+            <div class="search-box">
+
+                <input
+                    type="text"
+                    placeholder="Search..."
+                >
+
+            </div>
+
+            <div class="profile">
+
+                <i class="fa-solid fa-circle-user"></i>
+
+                <span id="exchangeUserName"></span>
+
+            </div>
+
+        </div>
+
+
+        <!-- Heading -->
+
+        <section class="heading">
+
+            <h1>Skill Exchange</h1>
+
+            <p>
+                Connect and exchange knowledge with your exchange partner.
+            </p>
+
+        </section>
+
+
+        <!-- Exchange Card -->
+
+        <section class="exchange-card">
+
+            <div class="exchange-icon">
+
+                <i class="fa-solid fa-right-left"></i>
+
+            </div>
+
+
+            <h2>Exchange Partner</h2>
+
+            <h3 id="partnerName"></h3>
+
+
+            <div class="exchange-details">
+
+                <div class="skill-box">
+
+                    <i class="fa-solid fa-chalkboard-user"></i>
+
+                    <h4>You Can Teach</h4>
+
+                    <p id="offeredSkill"></p>
+
+                </div>
+
+
+                <div class="exchange-arrow">
+
+                    <i class="fa-solid fa-arrow-right-arrow-left"></i>
+
+                </div>
+
+
+                <div class="skill-box">
+
+                    <i class="fa-solid fa-graduation-cap"></i>
+
+                    <h4>You Want To Learn</h4>
+
+                    <p id="wantedSkill"></p>
+
+                </div>
+
+            </div>
+
+
+            <!-- Future Chat Button -->
+
+            <button
+                class="chat-button"
+                onclick="startChat()">
+
+                <i class="fa-solid fa-comments"></i>
+                Start Conversation
+
+            </button>
+
+            <button
+                class="complete-button"
+                onclick="completeExchange()">
+
+               <i class="fa-solid fa-check"></i>
+               Mark Exchange as Completed
+            </button>
+            
+            <button
+                class="back-button"
+                onclick="window.location.href='requests.html'">
+
+                <i class="fa-solid fa-arrow-left"></i>
+                Back to Requests
+
+            </button>
+
+        </section>
+
+    </main>
+
+</div>
+
+
+<script src="../js/exchange.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,559 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+html,
+body {
+    width: 100%;
+    min-height: 100%;
+}
+
+body {
+    background: #f4f6f5;
+    color: #293238;
+}
+
+.container {
+    display: flex;
+    min-height: 100vh;
+}
+
+
+/* ===============================
+   SIDEBAR
+   =============================== */
+
+.sidebar {
+    width: 220px;
+    background: #293238;
+    color: white;
+    padding: 35px 20px;
+    flex-shrink: 0;
+}
+
+.sidebar h2 {
+    text-align: center;
+    margin-bottom: 35px;
+    font-size: 25px;
+    font-weight: 600;
+    color: white;
+}
+
+.sidebar ul {
+    list-style: none;
+}
+
+.sidebar ul li {
+    padding: 13px 15px;
+    margin-bottom: 10px;
+    border-radius: 12px;
+    cursor: pointer;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    transition: 0.3s;
+}
+
+.sidebar ul li i {
+    width: 20px;
+    text-align: center;
+}
+
+.sidebar ul li:hover,
+.sidebar ul .active {
+    background: #e8edeb;
+    color: #293238;
+}
+
+
+/* ===============================
+   SIDEBAR LINKS
+   =============================== */
+
+.sidebar ul li a {
+    text-decoration: none;
+    color: inherit;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    width: 100%;
+}
+
+.sidebar ul li a:visited {
+    color: inherit;
+}
+
+.sidebar ul li a:hover {
+    color: inherit;
+}
+
+
+/* ===============================
+   MAIN CONTENT
+   =============================== */
+
+.main-content {
+    flex: 1;
+    padding: 25px 30px 40px;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+
+/* ===============================
+   TOPBAR
+   =============================== */
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.search-box input {
+    width: 410px;
+    height: 48px;
+
+    border: none;
+    outline: none;
+    border-radius: 25px;
+
+    padding: 0 20px;
+
+    background: white;
+
+    box-shadow: 0 4px 15px rgba(41, 50, 56, 0.08);
+
+    font-size: 14px;
+}
+
+.search-box input::placeholder {
+    color: #9a9fa1;
+}
+
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.profile i {
+    font-size: 40px;
+    color: #293238;
+}
+
+.profile span {
+    font-size: 17px;
+    font-weight: 600;
+    color: #293238;
+}
+
+
+/* ===============================
+   WELCOME CARD
+   =============================== */
+
+.welcome-card {
+    background: white;
+
+    min-height: 280px;
+
+    border-radius: 22px;
+
+    padding: 35px 45px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-bottom: 35px;
+
+    box-shadow: 0 8px 25px rgba(41, 50, 56, 0.07);
+}
+
+.welcome-text {
+    max-width: 600px;
+}
+
+.welcome-text h1 {
+    color: #293238;
+
+    font-size: 38px;
+
+    margin-bottom: 12px;
+
+    font-weight: 600;
+}
+
+.welcome-text p {
+    color: #747b7d;
+
+    font-size: 16px;
+
+    margin-bottom: 25px;
+
+    line-height: 1.7;
+}
+
+.welcome-text button {
+    background: #293238;
+
+    color: white;
+
+    border: none;
+
+    padding: 12px 25px;
+
+    border-radius: 25px;
+
+    cursor: pointer;
+
+    font-size: 14px;
+
+    transition: 0.3s;
+}
+
+.welcome-text button:hover {
+    background: #465158;
+
+    transform: translateY(-2px);
+}
+
+.welcome-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.welcome-image img {
+    width: 230px;
+    max-height: 210px;
+    object-fit: contain;
+}
+
+
+/* ===============================
+   SKILLS
+   =============================== */
+
+.skills {
+    margin-bottom: 35px;
+}
+
+.skills h2 {
+    color: #293238;
+
+    font-size: 25px;
+
+    margin-bottom: 18px;
+
+    font-weight: 600;
+}
+
+.cards {
+    display: flex;
+    gap: 20px;
+    width: 100%;
+}
+
+
+/* ===============================
+   SKILL CARDS
+   =============================== */
+
+.card {
+    flex: 1;
+
+    min-height: 170px;
+
+    padding: 25px 15px;
+
+    border-radius: 18px;
+
+    text-align: center;
+
+    box-shadow: 0 7px 20px rgba(41, 50, 56, 0.07);
+
+    transition: 0.3s;
+
+    background: white;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+
+    box-shadow: 0 12px 25px rgba(41, 50, 56, 0.12);
+}
+
+
+/* Different pastel colors for cards */
+
+.card:nth-child(1) {
+    background: #f7f3b5;
+}
+
+.card:nth-child(2) {
+    background: #cfe5ea;
+}
+
+.card:nth-child(3) {
+    background: #e5dde2;
+}
+
+.card:nth-child(4) {
+    background: #dce8df;
+}
+
+
+.card h3 {
+    color: #293238;
+
+    font-size: 20px;
+
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #5f686b;
+
+    font-size: 14px;
+
+    margin-bottom: 18px;
+}
+
+.card button {
+    background: #293238;
+
+    color: white;
+
+    border: none;
+
+    padding: 9px 22px;
+
+    border-radius: 20px;
+
+    cursor: pointer;
+
+    font-size: 13px;
+
+    transition: 0.3s;
+}
+
+.card button:hover {
+    background: #465158;
+
+    transform: translateY(-2px);
+}
+
+
+/* ===============================
+   RECENT REQUESTS
+   =============================== */
+
+.requests {
+    display: flex;
+    flex-direction: column;
+}
+
+.requests h2 {
+    margin-bottom: 18px;
+
+    color: #293238;
+
+    font-size: 25px;
+
+    font-weight: 600;
+}
+
+.request-box {
+    background: white;
+
+    padding: 17px 20px;
+
+    margin-bottom: 12px;
+
+    border-radius: 15px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    box-shadow: 0 6px 18px rgba(41, 50, 56, 0.06);
+
+    transition: 0.3s;
+}
+
+.request-box:hover {
+    transform: translateX(4px);
+}
+
+.request-box > span:first-child {
+    font-size: 15px;
+    color: #293238;
+}
+
+
+/* ===============================
+   REQUEST STATUS
+   =============================== */
+
+.pending {
+    background: #f7f3b5;
+
+    color: #665f22;
+
+    padding: 6px 15px;
+
+    border-radius: 20px;
+
+    font-size: 13px;
+}
+
+.accepted {
+    background: #dce8df;
+
+    color: #39734d;
+
+    padding: 6px 15px;
+
+    border-radius: 20px;
+
+    font-size: 13px;
+}
+
+.rejected {
+    background: #eadde0;
+
+    color: #9b4b57;
+
+    padding: 6px 15px;
+
+    border-radius: 20px;
+
+    font-size: 13px;
+}
+
+
+/* ===============================
+   RESPONSIVE
+   =============================== */
+
+@media (max-width: 1000px) {
+
+    .sidebar {
+        width: 190px;
+    }
+
+    .main-content {
+        padding: 20px;
+    }
+
+    .search-box input {
+        width: 300px;
+    }
+
+    .welcome-card {
+        padding: 30px;
+    }
+
+    .welcome-text h1 {
+        font-size: 32px;
+    }
+
+    .welcome-image img {
+        width: 190px;
+    }
+}
+
+
+@media (max-width: 800px) {
+
+    .container {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        padding: 15px 20px;
+    }
+
+    .sidebar h2 {
+        margin-bottom: 15px;
+    }
+
+    .sidebar ul {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 5px;
+    }
+
+    .sidebar ul li {
+        margin-bottom: 0;
+    }
+
+    .main-content {
+        padding: 20px;
+    }
+
+    .topbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .search-box {
+        width: 100%;
+    }
+
+    .search-box input {
+        width: 100%;
+    }
+
+    .welcome-card {
+        flex-direction: column;
+        text-align: center;
+        gap: 25px;
+    }
+
+    .cards {
+        flex-direction: column;
+    }
+
+    .card {
+        width: 100%;
+    }
+}
+
+
+@media (max-width: 500px) {
+
+    .main-content {
+        padding: 15px;
+    }
+
+    .welcome-card {
+        padding: 25px 20px;
+    }
+
+    .welcome-text h1 {
+        font-size: 28px;
+    }
+
+    .welcome-image img {
+        width: 160px;
+    }
+
+    .request-box {
+        padding: 14px;
+    }
+}

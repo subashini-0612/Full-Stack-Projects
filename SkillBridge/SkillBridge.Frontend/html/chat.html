@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Chat | SkillBridge</title>
+
+    <link rel="stylesheet" href="../css/chat.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+
+        <h2>SkillBridge</h2>
+
+        <ul>
+
+            <li onclick="window.location.href='dashboard.html'">
+                <i class="fa-solid fa-house"></i>
+                Dashboard
+            </li>
+
+            <li onclick="window.location.href='browseskills.html'">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                Browse Skills
+            </li>
+
+            <li onclick="window.location.href='profile.html'">
+                <i class="fa-solid fa-user"></i>
+                Profile
+            </li>
+
+            <li onclick="window.location.href='requests.html'">
+                <i class="fa-solid fa-right-left"></i>
+                Requests
+            </li>
+
+            <li class="active"> 
+                <i class="fa-solid fa-comments"></i> 
+                 Chat
+            </li>
+
+            <li onclick="logout()">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                Logout
+            </li>
+
+        </ul>
+
+    </aside>
+
+
+    <!-- Main Content -->
+
+    <main class="main-content">
+
+        <!-- Topbar -->
+
+        <div class="topbar">
+
+            <div class="search-box">
+
+                <input type="text" placeholder="Search...">
+
+            </div>
+
+            <div class="profile">
+
+                <i class="fa-solid fa-circle-user"></i>
+
+                <span id="chatUserName"></span>
+
+            </div>
+
+        </div>
+
+
+        <!-- Heading -->
+
+        <section class="heading">
+
+            <h1>Chat</h1>
+
+            <p>Connect with your exchange partner.</p>
+
+        </section>
+
+
+        <!-- Chat -->
+
+        <div class="chat-container">
+
+            <!-- Chat Header -->
+
+            <div class="chat-header">
+
+                <i class="fa-solid fa-circle-user"></i>
+
+                <div>
+
+                    <h2 id="partnerName">
+                        Exchange Partner
+                    </h2>
+
+                    <p>Skill Exchange</p>
+
+                </div>
+
+            </div>
+
+
+            <!-- Messages -->
+
+            <div class="messages" id="messagesContainer">
+
+                <div class="no-messages">
+
+                    <i class="fa-solid fa-comments"></i>
+
+                    <p>No messages yet.</p>
+
+                    <span>Start the conversation!</span>
+
+                </div>
+
+            </div>
+
+
+            <!-- Message Input -->
+
+            <div class="message-input">
+
+                <input
+                    type="text"
+                    id="messageInput"
+                    placeholder="Type a message..."
+                >
+
+                <button onclick="sendMessage()">
+
+                    <i class="fa-solid fa-paper-plane"></i>
+
+                    Send
+
+                </button>
+
+            </div>
+
+
+            <!-- Back Button -->
+
+            <!-- Back Button -->
+
+            <div class="back-button">
+
+                <button onclick="window.location.href='exchange.html?requestId=' + requestId">
+
+                  <i class="fa-solid fa-arrow-left"></i>
+
+                  Back to Exchange
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </main>
+
+</div>
+
+
+<script src="../js/chat.js"></script>
+
+<!-- RIGHT CLICK MENU -->
+
+<div id="messageContextMenu" class="message-context-menu">
+
+    <button onclick="deleteSelectedMessage()">
+        <i class="fa-solid fa-trash"></i>
+        Delete message
+    </button>
+
+</div>
+
+</body>
+
+</html>

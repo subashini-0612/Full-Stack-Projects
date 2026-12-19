@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | SkillBridge</title>
+
+    <link rel="stylesheet" href="../css/dashboard.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+
+        <h2>SkillBridge</h2>
+
+        <ul>
+
+            <li class="active">
+                <i class="fa-solid fa-house"></i>
+                Dashboard
+            </li>
+
+            <li>
+                <a href="browseskills.html">
+                  <i class="fa-solid fa-magnifying-glass"></i>
+                  Browse Skills
+                </a>
+            </li>
+
+            <li onclick="window.location.href='profile.html'">
+                <i class="fa-solid fa-user"></i>
+                Profile
+            </li>
+
+            <li onclick="window.location.href='requests.html'">
+                <i class="fa-solid fa-right-left"></i>
+                Requests
+            </li>
+
+            <li onclick="logout()">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                Logout
+            </li>
+
+        </ul>
+
+    </aside>
+
+
+    <!-- Main Content -->
+
+    <main class="main-content">
+
+        <!-- Navbar -->
+
+        <div class="topbar">
+
+            <div class="search-box">
+
+                <input 
+                    type="text" 
+                    id="dashboardSearch"
+                    placeholder="Search skills..."
+                >
+
+            </div>
+
+            <div class="profile">
+                <i class="fa-solid fa-circle-user"></i>
+                <span id="dashboardUserName"></span>
+            </div>
+
+        </div>
+
+
+        <!-- Welcome Card -->
+
+        <section class="welcome-card">
+
+            <div class="welcome-text">
+
+                <h1>Welcome Back 👋</h1>
+
+                <p>Connect with students, exchange knowledge and learn new skills.</p>
+
+                <button onclick="window.location.href='browseskills.html'">
+                    Browse Skills
+                </button>
+
+            </div>
+
+            <div class="welcome-image">
+
+                <img src="../images/dashboard.svg" alt="Dashboard">
+
+            </div>
+
+        </section>
+
+
+        <!-- Skill Cards -->
+
+        <section class="skills">
+
+            <h2>Available Skills</h2>
+
+            <div class="cards" id="skillsContainer">
+
+        </div>
+
+</section>
+
+
+        <!-- Requests -->
+
+        <section class="requests">
+
+            <h2>Recent Requests</h2>
+
+            <div id="recentRequests">
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="../js/dashboard.js"></script>
+
+</body>
+
+</html>

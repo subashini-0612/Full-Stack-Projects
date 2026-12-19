@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Profile | SkillBridge</title>
+
+    <link rel="stylesheet" href="../css/profile.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- ===============================
+         SIDEBAR
+         =============================== -->
+
+    <aside class="sidebar">
+
+        <h2>SkillBridge</h2>
+
+        <ul>
+
+            <li onclick="window.location.href='dashboard.html'">
+                <i class="fa-solid fa-house"></i>
+                Dashboard
+            </li>
+
+            <li onclick="window.location.href='browseskills.html'">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                Browse Skills
+            </li>
+
+            <li class="active">
+                <i class="fa-solid fa-user"></i>
+                Profile
+            </li>
+
+            <li onclick="window.location.href='requests.html'">
+                <i class="fa-solid fa-right-left"></i>
+                Requests
+            </li>
+
+            <li onclick="logout()">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                Logout
+            </li>
+
+        </ul>
+
+    </aside>
+
+
+    <!-- ===============================
+         MAIN CONTENT
+         =============================== -->
+
+    <main class="main-content">
+
+        <!-- TOPBAR -->
+
+        <div class="topbar">
+
+            <div class="search-box">
+                <input type="text" placeholder="Search...">
+            </div>
+
+            <div class="profile">
+
+                <i class="fa-solid fa-circle-user"></i>
+
+                <span id="topName"></span>
+
+            </div>
+
+        </div>
+
+
+        <!-- HEADING -->
+
+        <section class="heading">
+
+            <h1>My Profile</h1>
+
+            <p>Manage your profile information.</p>
+
+        </section>
+
+
+        <!-- ===============================
+             PROFILE CARD
+             =============================== -->
+
+        <div class="profile-card">
+
+            <!-- PROFILE HEADER -->
+
+            <div class="profile-header">
+
+                <i class="fa-solid fa-circle-user profile-icon"></i>
+
+                <h2 id="fullName"></h2>
+
+                <p id="bio"></p>
+
+            </div>
+
+
+            <!-- PROFILE DETAILS -->
+
+            <div class="details">
+
+                <div class="detail">
+                    <strong>Name</strong>
+                    <span id="name"></span>
+                </div>
+
+                <div class="detail">
+                    <strong>Email</strong>
+                    <span id="email"></span>
+                </div>
+
+                <div class="detail">
+                    <strong>College</strong>
+                    <span id="college"></span>
+                </div>
+
+                <div class="detail">
+                    <strong>Department</strong>
+                    <span id="department"></span>
+                </div>
+
+                <div class="detail">
+                    <strong>Location</strong>
+                    <span id="location"></span>
+                </div>
+
+                <div class="detail">
+                    <strong>Phone</strong>
+                    <span id="phone"></span>
+                </div>
+
+                <div class="detail">
+                    <strong>Skills Offered</strong>
+                    <span id="skillsOffered"></span>
+                </div>
+
+                <div class="detail">
+                    <strong>Skills Wanted</strong>
+                    <span id="skillsWanted"></span>
+                </div>
+
+                <!-- NEW -->
+
+                <div class="detail">
+                    <strong>Experience</strong>
+                    <span id="experience"></span>
+                </div>
+
+                <div class="detail">
+                    <strong>Teaching Level</strong>
+                    <span id="teachingLevel"></span>
+                </div>
+
+            </div>
+
+
+            <!-- EDIT PROFILE BUTTON -->
+
+            <div class="edit-profile-button">
+
+                <button onclick="openEditProfile()">
+
+                    <i class="fa-solid fa-pen"></i>
+
+                    Edit Profile
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </main>
+
+</div>
+
+
+<!-- ===============================
+     EDIT PROFILE MODAL
+     =============================== -->
+
+<div id="editProfileModal" class="edit-modal">
+
+    <div class="edit-modal-content">
+
+        <h2>Edit Profile</h2>
+
+
+        <label>Full Name</label>
+
+        <input
+            type="text"
+            id="editFullName"
+        >
+
+        <label>Bio</label>
+
+        <textarea
+            id="editBio"
+            placeholder="Tell others a little about yourself..."
+            rows="3"
+        ></textarea>
+
+
+        <label>Department</label>
+
+        <input
+            type="text"
+            id="editDepartment"
+        >
+
+
+        <label>College</label>
+
+        <input
+            type="text"
+            id="editCollege"
+        >
+
+
+        <label>Phone</label>
+
+        <input
+            type="text"
+            id="editPhone"
+        >
+
+
+        <label>Location</label>
+
+        <input
+            type="text"
+            id="editLocation"
+        >
+
+
+        <label>Skills Offered</label>
+
+        <input
+            type="text"
+            id="editSkillsOffered"
+            placeholder="Example: Hindi, English"
+        >
+
+
+        <label>Skills Wanted</label>
+
+        <input
+            type="text"
+            id="editSkillsWanted"
+            placeholder="Example: Python, Java"
+        >
+
+
+        <!-- NEW -->
+
+        <label>Experience</label>
+
+        <input
+            type="text"
+            id="editExperience"
+            placeholder="Example: 2 years"
+        >
+
+
+        <label>Teaching Level</label>
+
+        <input
+            type="text"
+            id="editTeachingLevel"
+            placeholder="Example: Beginner / Intermediate / Advanced"
+        >
+
+
+        <!-- BUTTONS -->
+
+        <div class="edit-buttons">
+
+            <button onclick="saveProfile()">
+                Save Changes
+            </button>
+
+            <button onclick="closeEditProfile()">
+                Cancel
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<script src="../js/profile.js"></script>
+
+</body>
+
+</html>

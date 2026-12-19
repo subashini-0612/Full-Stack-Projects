@@ -1,0 +1,378 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+
+html,
+body {
+    width: 100%;
+    min-height: 100%;
+}
+
+
+body {
+    background: #f4f5f5;
+    color: #27323a;
+}
+
+
+/* ===============================
+   MAIN CONTAINER
+================================ */
+
+.container {
+
+    width: 90%;
+    min-height: 100vh;
+
+    padding: 20px 0;
+
+    margin: auto;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 60px;
+}
+
+
+.left,
+.right {
+    flex: 1;
+}
+
+
+/* ===============================
+   LEFT IMAGE
+================================ */
+
+.left {
+    text-align: center;
+}
+
+
+.left img {
+
+    width: 68%;
+
+    max-width: 390px;
+}
+
+
+/* ===============================
+   REGISTER BOX
+================================ */
+
+.register-box {
+
+    width: 390px;
+
+    margin: auto;
+
+    background: white;
+
+    padding: 32px 35px;
+
+    border-radius: 22px;
+
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+
+.register-box h1 {
+
+    color: #27323a;
+
+    font-size: 30px;
+
+    margin-bottom: 8px;
+
+    font-weight: 600;
+}
+
+
+.register-box p {
+
+    color: #777;
+
+    margin-bottom: 20px;
+
+    font-size: 14px;
+
+    line-height: 24px;
+}
+
+
+/* ===============================
+   LABEL
+================================ */
+
+label {
+
+    display: block;
+
+    margin-bottom: 7px;
+
+    color: #27323a;
+
+    font-size: 14px;
+
+    font-weight: 500;
+}
+
+
+/* ===============================
+   INPUT
+================================ */
+
+.input-box {
+
+    margin-bottom: 15px;
+
+    position: relative;
+}
+
+
+.input-box input {
+
+    width: 100%;
+
+    height: 50px;
+
+    padding: 0 18px;
+
+    border: 1px solid #d9dddf;
+
+    border-radius: 10px;
+
+    font-size: 15px;
+
+    color: #27323a;
+
+    background: #fafafa;
+
+    outline: none;
+
+    transition: 0.3s;
+}
+
+
+.input-box input::placeholder {
+
+    color: #999;
+}
+
+
+.input-box input:hover {
+
+    border-color: #aeb7bb;
+}
+
+
+.input-box input:focus {
+
+    border-color: #27323a;
+
+    background: white;
+
+    box-shadow:
+        0 0 0 3px rgba(39, 50, 58, 0.08);
+}
+
+
+/* ===============================
+   PASSWORD INPUT
+================================ */
+
+.password-box input {
+
+    padding-right: 48px;
+}
+
+
+/* ===============================
+   EYE BUTTON
+================================ */
+
+.toggle-password {
+    position: absolute;
+
+    right: 14px;
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    width: 30px;
+    height: 30px;
+
+    margin: 0;
+    padding: 0;
+
+    border: none;
+    background: transparent;
+
+    color: #5f6b72;
+
+    font-size: 12px;
+
+    cursor: pointer;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    line-height: 1;
+}
+
+.toggle-password:hover {
+    background: transparent;
+    color: #27323a;
+    transform: translateY(-50%);
+}
+
+.toggle-password:hover {
+    background: transparent;
+    color: #27323a;
+    transform: translateY(-50%);
+}
+
+
+/* ===============================
+   REGISTER BUTTON
+================================ */
+
+#registerForm > button {
+
+    width: 100%;
+
+    padding: 13px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    margin-top: 5px;
+
+    background: #27323a;
+
+    color: white;
+
+    font-size: 15px;
+
+    font-family: 'Poppins', sans-serif;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+
+#registerForm > button:hover {
+
+    background: #182127;
+
+    transform: translateY(-2px);
+}
+
+
+/* ===============================
+   LOGIN LINK
+================================ */
+
+.login {
+
+    text-align: center;
+
+    margin-top: 22px;
+
+    color: #777;
+
+    font-size: 14px;
+}
+
+
+.login a {
+
+    color: #5d7f8a;
+
+    text-decoration: none;
+
+    font-weight: 600;
+
+    transition: 0.3s;
+}
+
+
+.login a:hover {
+
+    color: #27323a;
+
+    text-decoration: underline;
+}
+
+
+/* ===============================
+   RESPONSIVE
+================================ */
+
+@media (max-width: 900px) {
+
+    .container {
+
+        flex-direction: column;
+
+        justify-content: center;
+
+        gap: 40px;
+
+        padding: 40px 0;
+    }
+
+
+    .left img {
+
+        width: 250px;
+    }
+
+
+    .register-box {
+
+        width: 100%;
+
+        max-width: 390px;
+    }
+}
+
+
+@media (max-width: 500px) {
+
+    .container {
+
+        width: 92%;
+    }
+
+
+    .left img {
+
+        width: 200px;
+    }
+
+
+    .register-box {
+
+        padding: 28px 25px;
+    }
+
+
+    .register-box h1 {
+
+        font-size: 26px;
+    }
+}

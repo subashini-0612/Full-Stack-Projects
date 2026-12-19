@@ -1,0 +1,491 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+html,
+body {
+    width: 100%;
+    min-height: 100%;
+}
+
+body {
+    background: #f4f5f5;
+    color: #27323a;
+}
+
+.container {
+    display: flex;
+    min-height: 100vh;
+}
+
+
+/* ===============================
+   SIDEBAR
+   =============================== */
+
+.sidebar {
+    width: 220px;
+    background: #27323a;
+    color: white;
+    padding: 35px 20px;
+    flex-shrink: 0;
+}
+
+.sidebar h2 {
+    text-align: center;
+    margin-bottom: 35px;
+    font-size: 25px;
+    font-weight: 600;
+}
+
+.sidebar ul {
+    list-style: none;
+}
+
+.sidebar ul li {
+    padding: 13px 15px;
+    margin-bottom: 10px;
+    border-radius: 12px;
+    cursor: pointer;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    transition: 0.3s;
+}
+
+.sidebar ul li i {
+    width: 20px;
+    text-align: center;
+}
+
+.sidebar ul li:hover,
+.sidebar ul .active {
+    background: #eef1f2;
+    color: #27323a;
+}
+
+
+/* ===============================
+   MAIN CONTENT
+   =============================== */
+
+.main-content {
+    flex: 1;
+    padding: 25px 30px 40px;
+    min-height: 100vh;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+
+/* ===============================
+   TOPBAR
+   =============================== */
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.search-box input {
+    width: 410px;
+    height: 48px;
+
+    border: none;
+    outline: none;
+    border-radius: 25px;
+
+    padding: 0 20px;
+
+    background: white;
+
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+
+    font-size: 14px;
+}
+
+.search-box input::placeholder {
+    color: #999;
+}
+
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.profile i {
+    font-size: 40px;
+    color: #27323a;
+}
+
+.profile span {
+    font-size: 17px;
+    font-weight: 600;
+    color: #27323a;
+}
+
+
+/* ===============================
+   HEADING
+   =============================== */
+
+.heading {
+    margin-bottom: 25px;
+}
+
+.heading h1 {
+    color: #27323a;
+    font-size: 34px;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.heading p {
+    color: #777;
+    font-size: 15px;
+}
+
+
+/* ===============================
+   EXCHANGE CARD
+   =============================== */
+
+.exchange-card {
+    background: white;
+
+    max-width: 850px;
+
+    margin: 20px auto;
+
+    padding: 40px;
+
+    border-radius: 22px;
+
+    text-align: center;
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.07);
+}
+
+
+/* ===============================
+   EXCHANGE ICON
+   =============================== */
+
+.exchange-icon {
+    width: 75px;
+    height: 75px;
+
+    margin: 0 auto 18px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: #dff1f3;
+}
+
+.exchange-icon i {
+    font-size: 30px;
+    color: #27323a;
+}
+
+
+/* ===============================
+   EXCHANGE TITLE
+   =============================== */
+
+.exchange-card h2 {
+    color: #27323a;
+
+    margin-bottom: 6px;
+
+    font-size: 20px;
+}
+
+.exchange-card h3 {
+    color: #27323a;
+
+    font-size: 27px;
+
+    margin-bottom: 35px;
+
+    font-weight: 600;
+}
+
+
+/* ===============================
+   EXCHANGE DETAILS
+   =============================== */
+
+.exchange-details {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 25px;
+
+    margin-bottom: 35px;
+}
+
+
+/* ===============================
+   SKILL BOX
+   =============================== */
+
+.skill-box {
+    width: 280px;
+
+    min-height: 175px;
+
+    padding: 25px;
+
+    background: #f7f8f8;
+
+    border-radius: 18px;
+
+    border: none;
+
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+}
+
+.skill-box:first-child {
+    background: #f7f3b5;
+}
+
+.skill-box:last-child {
+    background: #cfe5ea;
+}
+
+.skill-box i {
+    font-size: 30px;
+
+    color: #27323a;
+
+    margin-bottom: 12px;
+}
+
+.skill-box h4 {
+    color: #27323a;
+
+    margin-bottom: 10px;
+
+    font-size: 15px;
+}
+
+.skill-box p {
+    color: #27323a;
+
+    font-size: 18px;
+
+    font-weight: 600;
+}
+
+
+/* ===============================
+   EXCHANGE ARROW
+   =============================== */
+
+.exchange-arrow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.exchange-arrow i {
+    font-size: 30px;
+
+    color: #27323a;
+}
+
+
+/* ===============================
+   BUTTONS
+   =============================== */
+
+.chat-button,
+.back-button {
+    border: none;
+
+    padding: 12px 25px;
+
+    border-radius: 10px;
+
+    font-family: 'Poppins', sans-serif;
+
+    font-size: 14px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+
+/* Start Conversation */
+
+.chat-button {
+    background: #27323a;
+
+    color: white;
+
+    margin-right: 10px;
+}
+
+.chat-button:hover {
+    background: #182127;
+
+    transform: translateY(-2px);
+}
+
+
+/* Back */
+
+.back-button {
+    background: #e5e7e9;
+
+    color: #333;
+}
+
+.back-button:hover {
+    background: #d4d7d9;
+
+    transform: translateY(-2px);
+}
+
+
+/* ===============================
+   RESPONSIVE
+   =============================== */
+
+@media (max-width: 1000px) {
+
+    .sidebar {
+        width: 190px;
+    }
+
+    .main-content {
+        padding: 20px;
+    }
+
+    .search-box input {
+        width: 300px;
+    }
+
+    .exchange-card {
+        padding: 30px;
+    }
+}
+
+
+@media (max-width: 800px) {
+
+    .container {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+
+        padding: 15px 20px;
+    }
+
+    .sidebar h2 {
+        margin-bottom: 15px;
+    }
+
+    .sidebar ul {
+        display: flex;
+
+        justify-content: center;
+
+        flex-wrap: wrap;
+
+        gap: 5px;
+    }
+
+    .sidebar ul li {
+        margin-bottom: 0;
+    }
+
+    .main-content {
+        padding: 20px;
+    }
+
+    .topbar {
+        flex-direction: column;
+
+        gap: 15px;
+    }
+
+    .search-box {
+        width: 100%;
+    }
+
+    .search-box input {
+        width: 100%;
+    }
+
+    .exchange-details {
+        flex-direction: column;
+    }
+
+    .exchange-arrow {
+        transform: rotate(90deg);
+    }
+
+    .skill-box {
+        width: 100%;
+    }
+
+    .exchange-card {
+        padding: 25px;
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    .chat-button,
+    .back-button {
+        width: 100%;
+
+        margin: 5px 0;
+    }
+}
+
+.complete-button {
+    border: none;
+    padding: 12px 25px;
+    border-radius: 10px;
+    background: #27323a;
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-right: 10px;
+}
+
+.complete-button:hover {
+    background: #182127;
+    transform: translateY(-2px);
+}

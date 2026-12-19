@@ -1,0 +1,344 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+html,
+body {
+    width: 100%;
+    min-height: 100%;
+}
+
+body {
+    background: #f4f5f5;
+    color: #27323a;
+}
+
+.container {
+    width: 90%;
+    min-height: 100vh;
+    margin: auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 60px;
+}
+
+
+/* ===============================
+   LEFT SECTION
+   =============================== */
+
+.left,
+.right {
+    flex: 1;
+}
+
+.left {
+    text-align: center;
+}
+
+.left img {
+    width: 75%;
+    max-width: 390px;
+}
+
+
+/* ===============================
+   LOGIN BOX
+   =============================== */
+
+.login-box {
+    background: white;
+
+    width: 380px;
+
+    margin: auto;
+
+    padding: 40px;
+
+    border-radius: 22px;
+
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.login-box h1 {
+    color: #27323a;
+
+    font-size: 30px;
+
+    margin-bottom: 10px;
+
+    font-weight: 600;
+}
+
+.login-box p {
+    color: #777;
+
+    margin-bottom: 25px;
+
+    font-size: 14px;
+}
+
+
+/* ===============================
+   INPUT BOX
+   =============================== */
+
+.input-box {
+    position: relative;
+
+    margin-bottom: 20px;
+}
+
+.input-box input {
+    width: 100%;
+
+    height: 55px;
+
+    padding: 0 18px;
+
+    border: 1px solid #d9dddf;
+
+    border-radius: 10px;
+
+    font-size: 15px;
+
+    color: #27323a;
+
+    background: #fafafa;
+
+    outline: none;
+
+    transition: 0.3s;
+}
+
+.input-box input::placeholder {
+    color: #999;
+}
+
+.input-box input:hover {
+    border-color: #aeb7bb;
+}
+
+.input-box input:focus {
+    border-color: #27323a;
+
+    background: white;
+
+    box-shadow:
+        0 0 0 3px rgba(39, 50, 58, 0.08);
+}
+
+
+/* ===============================
+   LABEL
+   =============================== */
+
+label {
+    display: block;
+
+    margin-bottom: 8px;
+
+    font-size: 14px;
+
+    font-weight: 500;
+
+    color: #27323a;
+}
+
+
+/* ===============================
+   LOGIN BUTTON
+   =============================== */
+
+button {
+    width: 100%;
+
+    padding: 14px;
+
+    border: none;
+
+    background: #27323a;
+
+    color: white;
+
+    border-radius: 10px;
+
+    font-size: 15px;
+
+    font-family: 'Poppins', sans-serif;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #182127;
+
+    transform: translateY(-2px);
+}
+
+
+/* ===============================
+   FORGOT PASSWORD
+   =============================== */
+
+.forgot-password {
+    text-align: right;
+
+    margin: 12px 0 22px;
+}
+
+.forgot-password a {
+    text-decoration: none;
+
+    color: #5d7f8a;
+
+    font-size: 13px;
+
+    font-weight: 500;
+
+    transition: 0.3s;
+}
+
+.forgot-password a:hover {
+    color: #27323a;
+
+    text-decoration: underline;
+}
+
+
+/* ===============================
+   REGISTER
+   =============================== */
+
+.register {
+    text-align: center;
+
+    margin-top: 20px;
+
+    color: #777;
+
+    font-size: 14px;
+}
+
+.register a {
+    color: #5d7f8a;
+
+    font-weight: 600;
+
+    text-decoration: none;
+
+    transition: 0.3s;
+}
+
+.register a:hover {
+    color: #27323a;
+
+    text-decoration: underline;
+}
+
+
+/* ===============================
+   RESPONSIVE
+   =============================== */
+
+@media (max-width: 900px) {
+
+    .container {
+        flex-direction: column;
+
+        justify-content: center;
+
+        gap: 40px;
+
+        padding: 40px 0;
+    }
+
+    .left img {
+        width: 250px;
+    }
+
+    .login-box {
+        width: 100%;
+
+        max-width: 380px;
+    }
+}
+
+
+@media (max-width: 500px) {
+
+    .container {
+        width: 92%;
+    }
+
+    .left img {
+        width: 200px;
+    }
+
+    .login-box {
+        padding: 30px 25px;
+    }
+
+    .login-box h1 {
+        font-size: 26px;
+    }
+}
+
+/* ===============================
+   PASSWORD SHOW / HIDE
+================================ */
+
+.password-box {
+    position: relative;
+}
+
+.password-box input {
+    padding-right: 48px;
+}
+
+.toggle-password {
+    position: absolute;
+
+    right: 14px;
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    width: 30px;
+    height: 30px;
+
+    margin: 0;
+    padding: 0;
+
+    border: none;
+    background: transparent;
+
+    color: #5f6b72;
+
+    font-size: 12px;
+
+    cursor: pointer;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    line-height: 1;
+}
+
+.toggle-password:hover {
+    background: transparent;
+
+    color: #27323a;
+
+    transform: translateY(-50%);
+}
